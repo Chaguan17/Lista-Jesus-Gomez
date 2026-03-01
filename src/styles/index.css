@@ -9,3 +9,111 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+
+body {
+  font:
+    14px "Helvetica Neue",
+    Helvetica,
+    Arial,
+    sans-serif;
+  line-height: 1.4em;
+  background: #f5f5f5;
+  color: #4d4d4d;
+  max-width: 550px;
+  margin: 0 auto;
+  font-weight: 300;
+}
+
+/* APP CONTAINER */
+.todoapp {
+  background: #fff;
+  margin: 130px 0 40px 0;
+  position: relative;
+  box-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.2),
+    0 25px 50px rgba(0, 0, 0, 0.1);
+}
+
+.todoapp h1 {
+  position: absolute;
+  top: -155px;
+  width: 100%;
+  font-size: 100px;
+  font-weight: 100;
+  text-align: center;
+  color: rgba(175, 47, 47, 0.15);
+}
+
+/* INPUT */
+.new-todo {
+  width: 100%;
+  font-size: 20px;
+  padding: 15px 15px 15px 55px;
+  border: none;
+  background: rgba(0, 0, 0, 0.003);
+  outline: none;
+}
+
+/* MAIN */
+.main {
+  border-top: 1px solid #e6e6e6;
+}
+
+/* LISTA */
+.todo-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.todo-list li {
+  position: relative;
+  font-size: 24px;
+  border-bottom: 1px solid #ededed;
+}
+
+.todo-list li label {
+  display: block;
+  padding: 15px 60px 15px 15px;
+}
+
+/* BOTÓN ELIMINAR */
+.destroy {
+  display: none;
+  position: absolute;
+  top: 0;
+  right: 10px;
+  bottom: 0;
+  width: 40px;
+  font-size: 30px;
+  color: #cc9a9a;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.destroy::after {
+  content: "×";
+}
+
+.todo-list li:hover .destroy {
+  display: block;
+}
+
+.destroy:hover {
+  color: #af5b5e;
+}
+
+/* FOOTER */
+.footer {
+  color: #777;
+  padding: 10px 15px;
+  border-top: 1px solid #e6e6e6;
+}
+
+.todo-count {
+  float: left;
+  font-size: 15px;
+  font-style: italic;
+  margin-top: -10px;
+}
